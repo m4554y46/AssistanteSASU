@@ -1,0 +1,55 @@
+{
+  "generated_at": "2026-12-03T14:13:52.809229+00:00",
+  "analyses": [
+    {
+      "profil": "Product Owner",
+      "resultats": 49,
+      "tjms_trouves": 0,
+      "tjm_moyen": 0,
+      "tjm_min_trouve": 0,
+      "tjm_max_trouve": 0,
+      "recommandation": "Pas assez de TJM publies pour tirer une conclusion fiable",
+      "alerte": false
+    },
+    {
+      "profil": "Product Manager",
+      "resultats": 7,
+      "tjms_trouves": 0,
+      "tjm_moyen": 0,
+      "tjm_min_trouve": 0,
+      "tjm_max_trouve": 0,
+      "recommandation": "Pas assez de TJM publies pour tirer une conclusion fiable",
+      "alerte": false
+    },
+    {
+      "profil": "Chef de projet IT",
+      "resultats": 3,
+      "tjms_trouves": 0,
+      "tjm_moyen": 0,
+      "tjm_min_trouve": 0,
+      "tjm_max_trouve": 0,
+      "recommandation": "Pas assez de TJM publies pour tirer une conclusion fiable",
+      "alerte": false
+    },
+    {
+      "profil": "Consultant IA / Data",
+      "resultats": 28,
+      "tjms_trouves": 0,
+      "tjm_moyen": 0,
+      "tjm_min_trouve": 0,
+      "tjm_max_trouve": 0,
+      "recommandation": "Pas assez de TJM publies pour tirer une conclusion fiable",
+      "alerte": false
+    },
+    {
+      "profil": "Scrum Master / Agile Coach",
+      "resultats": 15,
+      "tjms_trouves": 0,
+      "tjm_moyen": 0,
+      "tjm_min_trouve": 0,
+      "tjm_max_trouve": 0,
+      "recommandation": "Pas assez de TJM publies pour tirer une conclusion fiable",
+      "alerte": false
+    }
+  ]
+}
