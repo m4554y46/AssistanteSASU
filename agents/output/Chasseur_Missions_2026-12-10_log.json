@@ -1,0 +1,193 @@
+{
+  "generated_at": "2026-12-10T02:01:54.725353+00:00",
+  "missions_count": 10,
+  "missions": [
+    {
+      "title": "Product Owner",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/product-owner/product-owner-1388",
+      "snippet": "Contexte de la mission Notre client, un acteur majeur de la mobilité en France, renforce l'équipe Produits de sa plateforme IT. Rattaché au Lead PM Infrastructures Cloud, vous recueillerez les besoins des équipes en matière d'hébergement cloud et de stratégie containers (Kubernetes), pour faire de vos produits des solutions à l'état de l'art, avec la meilleure expérience utilisateur et un coût maîtrisé. Vos missions Vision produit Porter la raison d'être et la trajectoire des produits du périmètre, en s'appuyant sur la veille technologique et les benchmarks Partager et challenger cette vision auprès des parties prenantes Recueil des besoins Développer une forte proximité avec les équipes de développement (référents, lead tech, lead ops) pour comprendre leurs enjeux Animer des ateliers et des boucles de feedback régulières Formaliser les besoins de toutes les parties prenantes : sécurité, CTO, direction de la production et des opérations Décliner la stratégie IT et la politique de sécurité à travers les produits Priorisation et roadmap Évaluer la valeur des initiatives à l'aide de KPI et les inscrire dans les roadmaps Comparer les produits internes aux solutions du marché Appliquer une méthode de priorisation transparente pour toutes les parties prenantes Animation de la réalisation Gérer et animer le backlog produit (études, initiatives, epics, user stories) avec l'Agile Master Préparer le Release Planning Day Garantir la qualité des études, y compris sur leur volet financier, en mobilisant les expertises nécessaires (architecture, sécurité) Favoriser la réduction de la dette technique et l'amélioration continue Mesurer la valeur apportée et valider le « done » des user stories Pilotage des coûts Construire une vision consolidée des coûts : licences, hébergement, jours-homme Proposer des modèles de financement adaptés à la maturité et à l'usage des produits Conseiller les équipes sur leurs usages pour optimiser le coût global Déploiement et communication Animer les communautés de pratiques Suivre le déploiement et les mises à jour des produits Communiquer sur les produits et technologies du périmètre auprès des autres équipes Interlocuteurs Delivery Managers, équipes de la plateforme IT, PM et PO, architectes, FinOps, responsables et référents des équipes de développement, Manager Produits Tech et CTO. Profil recherché Vous maîtrisez le product management et les méthodes agiles, et connaissez bien le cloud AWS et Kubernetes. Rigoureux et organisé, vous savez faire passer des messages avec assertivité, animer des équipes et fédérer. Vous avez un état d'esprit DevOps.",
+      "source": "free-work.com",
+      "score": 6.8,
+      "tjm": "non communiqué",
+      "tjm_value": 0,
+      "fit_skills": [
+        "product owner",
+        "product management",
+        "delivery manager"
+      ],
+      "decision": "POSTULER",
+      "industry_match": [],
+      "company": "VISIAN",
+      "location": "Lille",
+      "duration": null
+    },
+    {
+      "title": "Product Owner / Proxy Product Owner (PO/PPO) – AMOA SI & Recette fonctionnelle",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/consultant-moa-amoa/product-owner-proxy-product-owner-po-ppo-amoa-si-recette-fonctionnelle",
+      "snippet": "Dans le cadre de projets de transformation et d'amélioration continue des systèmes d'information, nous recherchons un Product Owner / Proxy Product Owner pour accompagner les équipes métier et techniques dans le suivi fonctionnel, la maintenance évolutive et la recette de plusieurs applications. Vos principales missions 1. Analyse des besoins et gestion du backlog Recueillir et analyser les besoins des utilisateurs et de la maîtrise d'ouvrage. Étudier les évolutions fonctionnelles des applications, notamment les évolutions RSE/RSN. Formaliser les règles de gestion et les spécifications fonctionnelles. Définir les critères d'acceptation. Contribuer à la gestion du backlog : fonctionnalités, Epics et User Stories, selon la méthode projet retenue. 2. Coordination et suivi des évolutions Assurer l'interface entre les équipes MOA, MOE, les prestataires, les éditeurs et les utilisateurs. Qualifier, prioriser et suivre les demandes d'évolution et les anomalies. Participer au suivi des jalons et aux arbitrages. Contribuer aux réunions de suivi et aux rituels projet. 3. Support fonctionnel et gestion des incidents Accompagner les utilisateurs dans l'utilisation des applications. Analyser et qualifier les incidents fonctionnels et techniques. Intervenir sur les problématiques d'authentification CERBERE, d'habilitations, de licences, de synchronisation et de journaux applicatifs. Coordonner le traitement des incidents avec les équipes techniques et les éditeurs. Exploiter les retours utilisateurs pour améliorer les applications et leur documentation. 4. Suivi des échanges interapplicatifs Participer au suivi, à l'analyse et à la refonte d'un système européen d'échange d'informations. Analyser les flux de communication avec le Hub ERRU : requêtes, réponses et notifications. Produire des statistiques sur les messages entrants et sortants. Construire des indicateurs par année, période, pays et type de message. 5. Recette fonctionnelle et validation Préparer les cahiers de recette, scénarios de tests et jeux de données. Définir les résultats attendus. Exécuter les tests fonctionnels et de non-régression. Organiser et accompagner les campagnes de recette MOE, MOA et utilisateurs pilotes. Identifier, documenter et suivre les anomalies. Réaliser les contre-tests après correction. Produire les bilans de recette. 6. Documentation et transfert de connaissances Mettre à jour la documentation technique et fonctionnelle dans le WikiSI. Maintenir les supports d'information destinés aux utilisateurs et aux équipes informatiques. Documenter les environnements, procédures, incidents, prérequis, installations et paramétrages. Produire des guides utilisateurs et consignes opérationnelles. Participer au transfert de compétences. Livrables attendus Expressions de besoins et backlog fonctionnel. Spécifications fonctionnelles et critères d'acceptation. Cahiers, scénarios et bilans de recette. Tableaux de suivi des anomalies. Statistiques et tableaux de bord. Supports de réunion et comptes rendus. Documentation fonctionnelle et technique actualisée. Supports de transfert de connaissances. Suivi de la performance La mission implique également le suivi d'indicateurs relatifs : Au respect des jalons. À l'avancement des demandes. À l'exécution des tests. Au traitement des anomalies. À la production des bilans. À l'actualisation de la documentation. À la qualité des livrables. Aux indicateurs Agile, notamment la vélocité, lorsque la méthode est applicable.",
+      "source": "free-work.com",
+      "score": 6.8,
+      "tjm": "non communiqué",
+      "tjm_value": 0,
+      "fit_skills": [
+        "product owner",
+        "maîtrise d'ouvrage",
+        "transformation"
+      ],
+      "decision": "POSTULER",
+      "industry_match": [],
+      "company": "Signe +",
+      "location": "Aix-en-Provence",
+      "duration": null
+    },
+    {
+      "title": "product owner core",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/product-owner/product-owner-core",
+      "snippet": "Product Owner Merchant Experience (CDI)À propos du poste Vous souhaitez construire des produits qui ont un impact concret et immédiat sur le quotidien des commerçants ? Rejoignez une équipe produit au cœur de l'expérience marchand et contribuez à faire évoluer les outils utilisés chaque jour par des milliers de professionnels. En tant que Product Owner Merchant Experience , vous participerez à l'amélioration continue des parcours d'encaissement, des terminaux de paiement et du back-office marchand. Vous travaillerez en étroite collaboration avec les équipes Produit, Tech, Sales, Customer Success et Support afin de transformer les besoins terrain en fonctionnalités à forte valeur ajoutée. Vos missionsPilotage produit Recueillir, analyser et prioriser les besoins remontés par les équipes Sales, Customer Success et Support. Rédiger les spécifications fonctionnelles, user stories et critères d'acceptation. Gérer et prioriser le backlog produit de votre périmètre. Accompagner les équipes de développement tout au long du cycle de vie des fonctionnalités. Assurer la recette fonctionnelle et valider la qualité des livrables avant mise en production. Amélioration de l'expérience marchand Analyser les parcours utilisateurs afin d'identifier les irritants et opportunités d'amélioration. Réduire les sollicitations du support grâce à des parcours plus intuitifs et des fonctionnalités self-service. Suivre l'adoption des fonctionnalités et formuler des recommandations basées sur les usages observés. Participer au développement et à l'évolution du back-office marchand (MyYavin). Gestion des terminaux de paiement Piloter l'intégration et la validation des nouveaux terminaux commercialisés. Construire les plans de tests fonctionnels. Participer aux homologations et aux décisions de mise sur le marché. Garantir une expérience fluide et fiable pour les commerçants. Contribution à la stratégie produit Porter progressivement des projets de bout en bout, du cadrage jusqu'au lancement. Participer à la définition de la roadmap Produit avec la Product Manager et le Head of Product. Collaborer avec les équipes techniques afin d'aligner les enjeux business et utilisateurs.",
+      "source": "free-work.com",
+      "score": 6.8,
+      "tjm": "non communiqué",
+      "tjm_value": 0,
+      "fit_skills": [
+        "head of product",
+        "product manager",
+        "product owner"
+      ],
+      "decision": "POSTULER",
+      "industry_match": [],
+      "company": "STHREE SAS",
+      "location": "Paris",
+      "duration": null
+    },
+    {
+      "title": "Product Owner Sailpoint",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/product-owner/product-owner-sailpoint-1",
+      "snippet": "Dans le cadre du renforcement du pôle IAM , notre client recherche un Product Owner / Chef de projet SailPoint IIQ pour accompagner la refonte complète de la plateforme IIQ et le pilotage des projets de raccordement clients. Missions : 1. Pilotage du produit SailPoint IIQ Définir et porter la vision produit SailPoint IIQ. Gérer le backlog (recueil, priorisation, rédaction de user stories, critères d’acceptation). Garantir la cohérence des évolutions avec la roadmap et les exigences réglementaires. Assurer la conformité avec les normes NIS2, ISO 27001, RGPD. Participer à la documentation fonctionnelle (cartographie des identités, fiches processus, CI). 2. Pilotage des projets de raccordement clients Cadrer les besoins fonctionnels et techniques lors des ateliers de raccordement. Gérer les dépendances, les priorités et le planning des intégrations. Valider les spécifications fonctionnelles et assurer la qualité des livrables. Coordonner les équipes techniques, métiers et MCO. Participer aux phases de recette fonctionnelle et de mise en production. 3. Animation et reporting Animer les cérémonies Agile (daily, sprint planning, review, rétrospective). Travailler en étroite collaboration avec le Tech Lead IIQ, le Test Lead et les équipes support. Reporter l’avancement des activités auprès du Responsable d’Activité et du management.",
+      "source": "free-work.com",
+      "score": 5.9,
+      "tjm": "non communiqué",
+      "tjm_value": 0,
+      "fit_skills": [
+        "chef de projet",
+        "product owner"
+      ],
+      "decision": "POSTULER",
+      "industry_match": [],
+      "company": "INFORTIVE TRANSITION",
+      "location": "France",
+      "duration": null
+    },
+    {
+      "title": "Consultant IA Agentique – Copilot Studio",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/consultant/consultant-ia-agentique-copilot-studio",
+      "snippet": "En tant que Consultant IA Agentique & Citizen Development, vous accompagnerez les équipes métiers, notamment Retail, dans l'identification, la conception et le déploiement d'agents IA et d'automatisations. À l'interface des équipes Métiers, IT, Data et Cybersécurité, vous aurez trois grandes missions. Accompagner les métiers Animer des ateliers pour comprendre les processus et identifier les opportunités d'automatisation par l'IA. Formaliser et prioriser les use cases selon leur faisabilité et leur valeur business. Acculturer les collaborateurs à l'IA et être force de proposition sur de nouveaux cas d'usage. Concevoir et déployer des agents IA Co-construire des agents dans l'environnement Microsoft Copilot / Copilot Studio. Concevoir et optimiser les prompts (prompt engineering), prototyper rapidement et réaliser des POC. Connecter les agents aux données métiers (SAP, Cegid, Power BI) et automatiser des workflows et des reportings. Tester, fiabiliser et documenter les solutions. Développer le Citizen Development Former les collaborateurs à la création de prompts, d'agents et d'automatisations low-code/no-code. Créer des modèles d'agents, des bibliothèques de prompts et des guides de bonnes pratiques. Accompagner les futurs Citizen Developers et AI Champions, et faire émerger une communauté interne. Exemples de projets : un agent d'aide à la planification des équipes de vente en boutique (trafic, saisonnalité, compétences, absences), ou un agent qui génère chaque semaine un reporting consolidé pour la Direction à partir de SAP, Cegid et Power BI. Dans chacune de vos interventions, vous appliquerez une démarche Security by Design : confidentialité, gestion des droits d'accès, prévention du Shadow IT et respect du cadre de gouvernance IT et Data.",
+      "source": "free-work.com",
+      "score": 5.6,
+      "tjm": "non communiqué",
+      "tjm_value": 0,
+      "fit_skills": [
+        "consultant"
+      ],
+      "decision": "POSTULER",
+      "industry_match": [
+        "retail"
+      ],
+      "company": "ODHCOM - FREELANCEREPUBLIK",
+      "location": "Paris",
+      "duration": null
+    },
+    {
+      "title": "Ingénieur Travaux Voie Ferrée (3-5 ans) - 2163",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/ingenieur-apres-vente/ingenieur-travaux-voie-ferree-3-5-ans-2163",
+      "snippet": "Contexte Dans le cadre du projet de développement de la ligne 18 du Grand Paris Express, nous recherchons un Ingénieur Travaux spécialisé en Voie Ferrée (VF) afin de renforcer les équipes projet sur le secteur de Massy. Le consultant interviendra au sein des équipes de maîtrise d'œuvre et sera chargé de surveiller, contrôler et suivre la bonne exécution des travaux de voie ferrée réalisés par les entreprises titulaires. Il participera également à la préparation des travaux, au suivi des essais, à la gestion des interfaces techniques et aux opérations de réception des installations. Missions principales **Surveillance et suivi des travaux** - Assurer la surveillance de l'exécution des travaux de voie ferrée. - Contrôler régulièrement l'avancement des travaux et leur conformité aux exigences du projet. - Mettre en place les processus et les outils de suivi des travaux des entreprises titulaires. - Veiller à l'application des processus et méthodes définis sur le projet. - Réaliser des visites régulières de chantier et rédiger les fiches de suivi mensuelles. **Analyse technique et préparation des travaux** - Analyser les études d'exécution et les plans d'implantation. - Vérifier les spécifications d'interfaces avec les autres lots d'infrastructures. - Examiner les procédures d'installation des équipements de voie ferrée. - Préparer les interventions et vérifier les prérequis logistiques et documentaires : PPSPS, accès, mise à disposition des locaux et moyens nécessaires. - Participer à la mission VISA des documents d'exécution établis par les entreprises titulaires. **Essais, réception et contrôle** - Assurer le suivi des essais liés aux installations de voie ferrée. - Veiller à la levée des points d'arrêt. - Vérifier la bonne levée des réserves formulées lors des contrôles. - Participer aux opérations de recette et de réception des installations. - Rendre compte de l'avancement des travaux avant les mises à disposition. Compétences requises - Formation supérieure en génie civil, travaux publics, génie ferroviaire ou équivalent. - Minimum 3 ans d'expérience en suivi de chantier dans le domaine de la voie ferrée. - Bonne connaissance des travaux de voie ferrée et de leurs méthodes d'exécution. - Expérience en surveillance et contrôle de travaux. - Maîtrise de la lecture et de l'analyse des études d'exécution et plans d'implantation. - Expérience dans la préparation des travaux et le suivi des prérequis chantier. - Connaissance des procédures VISA, essais, points d'arrêt et levée des réserves. - Capacité à assurer le suivi des entreprises titulaires et à coordonner les interfaces techniques. Compétences appréciées - Expérience sur des projets ferroviaires, métro ou tramway. - Connaissance des environnements de maîtrise d'œuvre travaux (MOE/MOEX). - Expérience sur de grands projets d'infrastructures de transport. - Connaissance des interfaces entre la voie ferrée et les autres lots d'infrastructure. - Expérience sur des projets du Grand Paris Express. Qualités recherchées - Rigueur et sens de l'organisation. - Forte appétence pour le terrain. - Autonomie et proactivité. - Bonne capacité d'adaptation. - Aisance relationnelle et bonnes capacités de communication. - Sens de l'écoute et esprit d'équipe.",
+      "source": "free-work.com",
+      "score": 5.6,
+      "tjm": "non communiqué",
+      "tjm_value": 0,
+      "fit_skills": [
+        "consultant"
+      ],
+      "decision": "POSTULER",
+      "industry_match": [
+        "logistique"
+      ],
+      "company": "ISUPPLIER",
+      "location": "Massy",
+      "duration": null
+    },
+    {
+      "title": "Ingénieur Poste de Travail (H/F) - CDI",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/support-utilisateurs-bureautique-hot-liner/ingenieur-poste-de-travail-h-f-cdi-6",
+      "snippet": "Qui sommes-nous ? Artemys, acteur de la transformation numérique est une entreprise à taille humaine, avec plus de 30 ans d’expérience composée de plusieurs entités, chacune spécialisée dans leur domaine (Système, data, réseaux/sécu…) Ce qui nous distingue vraiment ? Ce n’est pas de dire que nous valorisons nos collaborateurs, c’est de le montrer chaque jour. Chez Artemys, l’humain est au cœur de tout ce que nous faisons. Nos valeurs, concrètes et vécues au quotidien : Convivialité : travailler dans une bonne ambiance, ça change tout Proximité : chaque membre de l’équipe a sa place et sa voix Écoute : vos idées comptent autant que votre travail Artemys Normandie , située à Isneauville (Près de Rouen) est une marque du Groupe Artemys. Elle accompagne les entreprises, principalement implantées à Rouen, Caen et Le Havre , et poursuit aujourd’hui son développement au-delà de la Normandie en les accompagnant dans leur transformation digitale. Notre expertise dans l’IT : Infrastructure Systèmes, Cloud DevOps, Modern Workplace & End-User Services. Notre pôle infogérance : Un Centre de Services situé au cœur d'Isneauville (76) nous permet également de délivrer des prestations en mode 24/7/365 dédiées au support utilisateurs et à la gestion des infrastructures informatiques. Votre mission (si vous l’acceptez) : Ingénieur Poste de Travail H/F - CDI Localisation : Isneauville (76) Rythme : Hybride (2.5 jours) Date de démarrage : Immédiate Fourchette de salaire : Entre 42K€ et 47K€ Nous recrutons dès à présent un Ingénieur Poste de Travail H/F en CDI . Dans cette nouvelle étape de votre carrière, nous vous proposons d’intervenir sur de belles missions auprès de notre Centre De Services situé à Isneauville (76) . Dans un contexte de modernisation du poste de travail et de migration vers les solutions cloud Microsoft, vous intégrerez une équipe infrastructure en charge de la gestion et de la sécurisation des environnements utilisateurs auprès de laquelle vous aurez la possibilité de : • Gérer Microsoft Intune : Administration complète de l’environnement Intune Configuration des stratégies de conformité et de sécurité Gestion des profils de configuration • Mettre en place et gérer le Conditional Access : Définition et implémentation des politiques d’accès conditionnel Sécurisation des accès aux applications et données Suivi et ajustement des règles en fonction des risques • Gérer les déploiements et enrôlements : Enrôlement des postes (Windows / mobiles) Gestion des environnements BYOD Standardisation des processus d’intégration • Gérer les mises à jour et le patching : Pilotage des mises à jour Windows et applicatives Gestion des anneaux de déploiement Suivi des vulnérabilités • Gérer le packaging applicatif : Création et maintenance de packages applicatifs (Win32, MSI, etc.) Déploiement via Intune Gestion du cycle de vie des applications • Gérer les politiques de sécurité : Déploiement de policies (compliance, configuration, sécurité) Hardening des postes Gestion des baseline de sécurité Microsoft • Assurer la documentation et l’amélioration continue : Rédaction de procédures et documentation technique Mise en place de standards et bonnes pratiques Veille technologique Le terrain de jeu ? Microsoft Intune (niveau expert) Azure AD / Entra ID Conditional Access Gestion des endpoints Windows 10/11 Windows Update for Business Packaging applicatif (Win32, MSI) Gestion des politiques de sécurité Compétences souhaitées : Microsoft Defender for Endpoint Defender poste de travail et Office 365 Gestion SharePoint / Teams Autopilot PowerShell (automatisation) Echange Online SCCM / MECM (en environnement hybride) Gestion des environnements BYOD Services Azure (Azure automation, Enregistrement applications entreprise, Log Analytic, Azure function (serverless)) Connaissance des normes sécurité (ISO, CIS…) Le profil que nous recherchons : Titulaire d’un diplôme/titre de niveau Bac+3 à Bac+5 en informatique, vous disposez d’une expérience d’au moins 3 ans en environnement poste de travail / modern workplace. Si vous êtes reconnu.e pour votre rigueur, autonomie, capacité à structurer, bon relationnel et esprit d’analyse, ce poste est parfait pour vous ! Le process pour nous rejoindre : simple et clair ! Échange RH : On discute de vos motivations et de l’adéquation avec nos valeurs (promis, pas de robotisation ici). Entretien opérationnel : Un échange approfondi pour clarifier vos missions. Proposition d'embauche : Si tout colle, on vous accueille officiellement chez Artemys ! Rémunération : 42 000 - 47 000 € (Selon votre expertise) Sans négliger les avantages indispensables : Carte SWILE (Tickets Restaurant, transports et CE). Mutuelle Groupe, Participation Groupe. Accompagnement RH, suivi managérial de proximité (Méthode Agile) Événements entreprise : Afterworks, Tech Meetups, soirées d’intégration, events sportifs, soirées gaming… Bienvenue dans l’aventure ARTEMYS Chez nous, chaque talent compte. Peu importe votre âge, vos origines, votre identité, votre religion ou votre orientation : ce qui nous intéresse, c’est vous et ce que vous avez à apporter. On s’engage à répondre à toutes les candidatures. Et ici, l’inclusion n’est pas qu’un mot : tous nos postes sont ouverts aux personnes en situation de handicap, et on fait tout pour créer un environnement où chacun peut s’épanouir. Prêt, feu, candidatez !",
+      "source": "free-work.com",
+      "score": 5.6,
+      "tjm": "non communiqué",
+      "tjm_value": 0,
+      "fit_skills": [
+        "transformation"
+      ],
+      "decision": "POSTULER",
+      "industry_match": [
+        "services"
+      ],
+      "company": "GROUPE ARTEMYS",
+      "location": "Isneauville",
+      "duration": null
+    },
+    {
+      "title": "Formateur Linux Cluster : Haute disponibilité et répartition de charge",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/administrateur-systeme-linux/formateur-linux-cluster-haute-disponibilite-et-repartition-de-charge",
+      "snippet": "Eluv recherche un formateur ou une formatrice indépendant(e) pour animer la formation « Linux Cluster : Haute disponibilité et répartition de charge ». Dates : 3j selon dispo Lieu : en présentiel à Dunkerque Programme de la formation : Objectifs pédagogiques - S'initier au Cluster et à la qualité de service - Gérer les ressources du Cluster avec le Quorum et le fencing - Répartir les charges avec LVS et HAPROXY - Suivre la révolution des orchestrateurs de conteneurs Programme Clusters et Qualité de service - Définition de la notion de SLA (Service Level Agreement) - Définition de la notion de \"scalabilité\" - Les différents types de cluster : - Cluster de calcul, haute performance – Grid Computing - Cluster Haute disponibilité (HA) - Cluster de stockage - Cluster d'équilibrage de charge – Load Balancing - Nouveau paradigme dans les clusters : la révolution des orchestrateurs de conteneurs Haute disponibilité avec Cluster Suite - La solution Red Hat Pacemaker - Architecture avec Pacemaker (CIB, CRMd, STONITH, Corosync, ...) - Mise en œuvre de la haute disponibilité avec PCS et PCS WebUI Le Quorum et le fencing : la gestion des ressources du cluster - Définition du fencing - Comment gérer une panne ? - Définition des ressources et services du cluster - Administration, gestion et monitoring des ressources du cluster - Stratégies de démarrage et d'arrêt du cluster Les clusters de stockage, gestion des données - Les questions importantes - Les différents types de stockage (mode bloc et mode filesystem) - Comprendre les différences de vocabulaire (SAN, NAS, iSCSI) - Introduction au multipathing - Mise en œuvre de iSCSI et GNBD (Global Network Block Device) - Particularités du système de fichiers en cluster : GFS2 (Global FileSystem) - Introduction aux concepts de système de fichier en cluster - Présentation de GFS2 - Cluster Logical Volume Manager (CLVM) - Présentation de Cephfs - Mise en œuvre d'une solution de stockage clusterisé Répartition de charge avec LVS et HAPROXY - Présentation de LVS (Linux Virtual Server) - Présentation de HAPROXY - Différentes architectures réseau de répartition de charge - Les algorithmes d'ordonnancement (round robin, least connection, source hashing, ...) - Persistance des sessions - Présentation des limites de la répartition de charge - Implémentation des solutions HAPROXY et LVS - Étude comparative La révolution des orchestrateurs de conteneurs - Kubernetes, Mesos, Docker Swarm : un nouveau paradigme - Le projet Kubernetes - Les objets avec et sans états - Équilibrage des charges logiciels - La mise à l'échelle automatique avec des serveurs nginx - Mise en œuvre d'un cluster de base de données avec Kubernetes Public visé : Administrateurs réseaux et systèmes sous UNIX/Linux. Prérequis des apprenants : Très bonne connaissance de Linux. Profil recherché : Formateur ou formatrice expérimenté(e) sur le sujet, avec une pratique professionnelle récente du terrain et, idéalement, une première expérience d'animation de formation. Statut indépendant (freelance, micro-entreprise ou portage salarial). Comment candidater : Postulez à cette offre : vous recevrez un mail avec le lien pour créer votre profil formateur sur la plateforme Eluv, y déposer votre CV et réserver un créneau de visio avec notre équipe. Vous pourrez ensuite vous positionner sur cette formation et sur toutes celles que vous pouvez assurer. À propos d'Eluv : Eluv est un organisme de formation spécialisé dans l'IT et le digital. Nous concevons et animons des formations pour les entreprises, en présentiel partout en France et à distance, en nous appuyant sur un réseau de formateurs indépendants experts de leur domaine. Nous prenons en charge la relation avec le client, la logistique et l'administratif, pour que le formateur puisse se concentrer sur l'animation de sa session.",
+      "source": "free-work.com",
+      "score": 5.3,
+      "tjm": "non communiqué",
+      "tjm_value": 0,
+      "fit_skills": [],
+      "decision": "A QUALIFIER",
+      "industry_match": [
+        "logistique",
+        "services"
+      ],
+      "company": "ELUV",
+      "location": "Dunkerque",
+      "duration": null
+    },
+    {
+      "title": "Un Product Owner sur Nantes",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/product-owner/un-product-owner-sur-nantes-6",
+      "snippet": "Almatek recherche pour l'un de ses clients Un Product Owner sur Nantes. Le Domaine Méthode offre aux équipes projets un cadre méthodologique avec un ensemble de services et moyens associés, pour soutenir leur efficacité opérationnelle et une démarche d’amélioration continue. Activités de l’équipe Méthode & Accompagnement : - Décrire les bonnes pratiques méthodologiques permettant de réaliser des logiciels de qualité - Déployer ces bonnes pratiques d'édition logicelles auprès des équipes - Assurer la conduite du changement auprès des équipes - Former et accompagner au quotidien les équipes sur leurs pratiques - Proposer des mesures qualitatives et quantitatives pour suivre le bon déploiement de ces pratiques Au sein de cette équipe il/elle participera : - A l’intégration des nouveaux sujets (IA, Réglementaires, Régaliens, Process projet….) dans le référentiel méthodologique - A l'évaluation des processus projets dans les équipes - A la conduite des actions d'amélioration au sein de la direction Méthode - A l’accompagnement de proximité de nos clients internes dans leur appropriation de la méthode - A l'animation de sessions de formation - A l'accompagnement des nouveaux responsables projets dans leur montée en compétence Compétences techniques : SaFe - Confirmé - Impératif JIRA - Confirmé - Important Confluence - Confirmé - Important Localisation : Nantes + 3 Jrs de TT",
+      "source": "free-work.com",
+      "score": 5.3,
+      "tjm": "non communiqué",
+      "tjm_value": 0,
+      "fit_skills": [
+        "product owner"
+      ],
+      "decision": "A QUALIFIER",
+      "industry_match": [
+        "services"
+      ],
+      "company": "Almatek",
+      "location": "Nantes",
+      "duration": null
+    },
+    {
+      "title": "Gestionnaire Applicatif H/F",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/responsable-gestionnaire-dapplication/gestionnaire-applicatif-h-f-11",
+      "snippet": "Nous recherchons, pour intervenir chez l'un de nos clients, un Gestionnaire Applicatif H/F. Au sein du service EXPLOITATION, vous participez au Maintien en Conditions Opérationnelles des applications Logistiques et Services Centraux. Vous serez l’interlocuteur entre les utilisateurs, la direction des Etudes ou les éditeurs de solutions. Maintenir en condition opérationnelle notre application SUPPLY-CHAIN de gestion des fruits et légumes en entrepôt (METI/EMAG). - répondre aux demandes utilisateurs - traiter les incidents niveau 1 et 2, et si besoin escalader en niveau 3. - Participer à l’automatisation des taches répétitives. - Gestion des accès aux applications (revue de comptes) - participer aux points récurrents éditeurs Renforcer notre équipe exploitation dans les autres taches : - Outil ERP interne : Demandes utilisateurs et suivi des incidents, - Outils externes (Horoquartz, Protecsys, Multiges) - Supervision des applications et des taches ordonnancées Coordonner avec la direction des Etudes, la MOA et/ou les Editeurs : Montées de versions, Gestion des évolutions",
+      "source": "free-work.com",
+      "score": 5.0,
+      "tjm": "non communiqué",
+      "tjm_value": 0,
+      "fit_skills": [],
+      "decision": "A QUALIFIER",
+      "industry_match": [
+        "logistique",
+        "services"
+      ],
+      "company": "Webnet",
+      "location": "Paris",
+      "duration": null
+    }
+  ]
+}
