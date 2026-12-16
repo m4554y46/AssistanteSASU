@@ -1,0 +1,185 @@
+{
+  "generated_at": "2026-12-16T20:39:58.542669+00:00",
+  "missions_count": 10,
+  "missions": [
+    {
+      "title": "Product Owner",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/product-owner/product-owner-1388",
+      "snippet": "Contexte de la mission Notre client, un acteur majeur de la mobilité en France, renforce l'équipe Produits de sa plateforme IT. Rattaché au Lead PM Infrastructures Cloud, vous recueillerez les besoins des équipes en matière d'hébergement cloud et de stratégie containers (Kubernetes), pour faire de vos produits des solutions à l'état de l'art, avec la meilleure expérience utilisateur et un coût maîtrisé. Vos missions Vision produit Porter la raison d'être et la trajectoire des produits du périmètre, en s'appuyant sur la veille technologique et les benchmarks Partager et challenger cette vision auprès des parties prenantes Recueil des besoins Développer une forte proximité avec les équipes de développement (référents, lead tech, lead ops) pour comprendre leurs enjeux Animer des ateliers et des boucles de feedback régulières Formaliser les besoins de toutes les parties prenantes : sécurité, CTO, direction de la production et des opérations Décliner la stratégie IT et la politique de sécurité à travers les produits Priorisation et roadmap Évaluer la valeur des initiatives à l'aide de KPI et les inscrire dans les roadmaps Comparer les produits internes aux solutions du marché Appliquer une méthode de priorisation transparente pour toutes les parties prenantes Animation de la réalisation Gérer et animer le backlog produit (études, initiatives, epics, user stories) avec l'Agile Master Préparer le Release Planning Day Garantir la qualité des études, y compris sur leur volet financier, en mobilisant les expertises nécessaires (architecture, sécurité) Favoriser la réduction de la dette technique et l'amélioration continue Mesurer la valeur apportée et valider le « done » des user stories Pilotage des coûts Construire une vision consolidée des coûts : licences, hébergement, jours-homme Proposer des modèles de financement adaptés à la maturité et à l'usage des produits Conseiller les équipes sur leurs usages pour optimiser le coût global Déploiement et communication Animer les communautés de pratiques Suivre le déploiement et les mises à jour des produits Communiquer sur les produits et technologies du périmètre auprès des autres équipes Interlocuteurs Delivery Managers, équipes de la plateforme IT, PM et PO, architectes, FinOps, responsables et référents des équipes de développement, Manager Produits Tech et CTO. Profil recherché Vous maîtrisez le product management et les méthodes agiles, et connaissez bien le cloud AWS et Kubernetes. Rigoureux et organisé, vous savez faire passer des messages avec assertivité, animer des équipes et fédérer. Vous avez un état d'esprit DevOps.",
+      "source": "free-work.com",
+      "score": 6.8,
+      "tjm": "non communiqué",
+      "tjm_value": 0,
+      "fit_skills": [
+        "product owner",
+        "product management",
+        "delivery manager"
+      ],
+      "decision": "POSTULER",
+      "industry_match": [],
+      "company": "VISIAN",
+      "location": "Lille",
+      "duration": null
+    },
+    {
+      "title": "Product Owner Sailpoint",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/product-owner/product-owner-sailpoint-1",
+      "snippet": "Dans le cadre du renforcement du pôle IAM , notre client recherche un Product Owner / Chef de projet SailPoint IIQ pour accompagner la refonte complète de la plateforme IIQ et le pilotage des projets de raccordement clients. Missions : 1. Pilotage du produit SailPoint IIQ Définir et porter la vision produit SailPoint IIQ. Gérer le backlog (recueil, priorisation, rédaction de user stories, critères d’acceptation). Garantir la cohérence des évolutions avec la roadmap et les exigences réglementaires. Assurer la conformité avec les normes NIS2, ISO 27001, RGPD. Participer à la documentation fonctionnelle (cartographie des identités, fiches processus, CI). 2. Pilotage des projets de raccordement clients Cadrer les besoins fonctionnels et techniques lors des ateliers de raccordement. Gérer les dépendances, les priorités et le planning des intégrations. Valider les spécifications fonctionnelles et assurer la qualité des livrables. Coordonner les équipes techniques, métiers et MCO. Participer aux phases de recette fonctionnelle et de mise en production. 3. Animation et reporting Animer les cérémonies Agile (daily, sprint planning, review, rétrospective). Travailler en étroite collaboration avec le Tech Lead IIQ, le Test Lead et les équipes support. Reporter l’avancement des activités auprès du Responsable d’Activité et du management.",
+      "source": "free-work.com",
+      "score": 5.9,
+      "tjm": "non communiqué",
+      "tjm_value": 0,
+      "fit_skills": [
+        "chef de projet",
+        "product owner"
+      ],
+      "decision": "POSTULER",
+      "industry_match": [],
+      "company": "INFORTIVE TRANSITION",
+      "location": "France",
+      "duration": null
+    },
+    {
+      "title": "Consultant IA Agentique – Copilot Studio",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/consultant/consultant-ia-agentique-copilot-studio",
+      "snippet": "En tant que Consultant IA Agentique & Citizen Development, vous accompagnerez les équipes métiers, notamment Retail, dans l'identification, la conception et le déploiement d'agents IA et d'automatisations. À l'interface des équipes Métiers, IT, Data et Cybersécurité, vous aurez trois grandes missions. Accompagner les métiers Animer des ateliers pour comprendre les processus et identifier les opportunités d'automatisation par l'IA. Formaliser et prioriser les use cases selon leur faisabilité et leur valeur business. Acculturer les collaborateurs à l'IA et être force de proposition sur de nouveaux cas d'usage. Concevoir et déployer des agents IA Co-construire des agents dans l'environnement Microsoft Copilot / Copilot Studio. Concevoir et optimiser les prompts (prompt engineering), prototyper rapidement et réaliser des POC. Connecter les agents aux données métiers (SAP, Cegid, Power BI) et automatiser des workflows et des reportings. Tester, fiabiliser et documenter les solutions. Développer le Citizen Development Former les collaborateurs à la création de prompts, d'agents et d'automatisations low-code/no-code. Créer des modèles d'agents, des bibliothèques de prompts et des guides de bonnes pratiques. Accompagner les futurs Citizen Developers et AI Champions, et faire émerger une communauté interne. Exemples de projets : un agent d'aide à la planification des équipes de vente en boutique (trafic, saisonnalité, compétences, absences), ou un agent qui génère chaque semaine un reporting consolidé pour la Direction à partir de SAP, Cegid et Power BI. Dans chacune de vos interventions, vous appliquerez une démarche Security by Design : confidentialité, gestion des droits d'accès, prévention du Shadow IT et respect du cadre de gouvernance IT et Data.",
+      "source": "free-work.com",
+      "score": 5.6,
+      "tjm": "non communiqué",
+      "tjm_value": 0,
+      "fit_skills": [
+        "consultant"
+      ],
+      "decision": "POSTULER",
+      "industry_match": [
+        "retail"
+      ],
+      "company": "ODHCOM - FREELANCEREPUBLIK",
+      "location": "Paris",
+      "duration": null
+    },
+    {
+      "title": "Proxy Product Owner",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/product-owner/proxy-product-owner-177",
+      "snippet": "Besoin Nous recherchons un(e) Proxy Product Owner pour une mission stratégique chez un client. Vous assurerez la continuité du projet en son absence. Le client mène 3 projets : un parcours de souscription en ligne (clients externes), un portail à destination de partenaires distributeurs et un portail à destination de tiers (récupération de données). Missions principales Comprendre et creuser le besoin client Mener des ateliers métier Récolter et synthétiser les besoins Écrire des user stories avec leurs critères d'acceptance Tester les fonctionnalités et échanger avec l'équipe de développement Suivre le planning et les priorités fixées Accompagner les utilisateurs dans la prise en main des produits Assurer la continuité du projet Informations complémentaires Rythme : 3 jours sur site / 2 jours de télétravail Localisation : mission stratégique à 1 h de Paris Montparnasse Organisation : logistique de déplacement (train, hôtel) entièrement gérée et financée par IT-NewVision Cohésion : trajets et séjours sur site effectués en équipe Profil Expérience requise Bac +5 en informatique (école d'ingénieur non obligatoire) 2 à 7 ans d'expérience post-diplôme Compétences Savoir recueillir un besoin et conduire un atelier Rédiger des user stories Réaliser des tests Respecter un planning et suivre les priorités Justifier d'un niveau confirmé en SQL Connaitre les modèles de données Un vernis énergie est souhaitable. Capacité à monter en compétences dans un contexte client complexe. Qualités requises Comprendre un besoin et savoir poser les bonnes questions Capacité à être synthétique Rigueur",
+      "source": "free-work.com",
+      "score": 5.6,
+      "tjm": "non communiqué",
+      "tjm_value": 0,
+      "fit_skills": [
+        "product owner"
+      ],
+      "decision": "POSTULER",
+      "industry_match": [
+        "logistique"
+      ],
+      "company": "IT-newvision sas",
+      "location": "Paris",
+      "duration": null
+    },
+    {
+      "title": "Product Owner Senior",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/product-owner/product-owner-senior-85",
+      "snippet": "Contexte Notre client, un acteur majeur de la mobilité en France, renforce l'équipe Produits de sa plateforme IT. Rattaché au Lead PM Infrastructures Cloud, vous recueillerez les besoins des utilisateurs en matière d'hébergement cloud et de stratégie containers (Kubernetes), pour que les produits de votre périmètre restent à l'état de l'art, avec la meilleure expérience utilisateur et un coût maîtrisé. Vous travaillerez avec vos pairs pour proposer un portefeuille produit cohérent, aligné sur la stratégie IT de l'entreprise. Activités et responsabilités Vision produit Porter la raison d'être et la trajectoire des produits du périmètre, en s'appuyant sur la veille technologique et les benchmarks Partager et challenger cette vision auprès des parties prenantes Recueil des besoins Développer une forte proximité avec les équipes de développement (référents, lead tech, lead ops) pour comprendre leurs enjeux Animer des ateliers et des boucles de feedback régulières Formaliser les besoins de toutes les parties prenantes : sécurité, CTO, direction de la production et des opérations Décliner la stratégie IT et la politique de sécurité à travers les produits Priorisation et roadmap Évaluer la valeur des initiatives à l'aide de KPI et les inscrire dans les roadmaps Comparer les produits internes aux solutions du marché Appliquer une méthode de priorisation transparente pour toutes les parties prenantes Animation de la réalisation Gérer et animer le backlog produit (études, initiatives, epics, user stories) avec l'Agile Master Préparer le Release Planning Day Garantir la qualité des études, y compris sur leur volet financier, en mobilisant les expertises nécessaires (architecture, sécurité) Favoriser la réduction de la dette technique et l'amélioration continue Mesurer la valeur apportée et valider le « done » des user stories Pilotage des coûts Construire une vision consolidée des coûts : licences, hébergement, jours-homme Proposer des modèles de financement adaptés à la maturité et à l'usage des produits Conseiller les équipes sur leurs usages pour optimiser le coût global Déploiement et communication Animer les communautés de pratiques Suivre le déploiement et les mises à jour des produits Communiquer sur les produits et technologies du périmètre auprès des autres équipes Outils AWS (EKS), Kubernetes, Docker, GitLab, Jenkins, Artifactory, Datadog, Jira, Notion, Miro. Interlocuteurs Delivery Managers, équipes de la plateforme IT, PM et PO, architectes, FinOps, responsables et référents des équipes de développement, Manager Produits Tech et CTO.",
+      "source": "free-work.com",
+      "score": 5.6,
+      "tjm": "non communiqué",
+      "tjm_value": 0,
+      "fit_skills": [
+        "product owner",
+        "delivery manager"
+      ],
+      "decision": "POSTULER",
+      "industry_match": [],
+      "company": "VISIAN",
+      "location": "Lille",
+      "duration": null
+    },
+    {
+      "title": "Product owner core payment",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/product-owner/product-owner-core-payment",
+      "snippet": "Piloter le cycle de vie des paiements : autorisation, capture, remise et réconciliation. Assurer le suivi des incidents et coordonner leur résolution avec les équipes techniques. Participer aux évolutions des applications de paiement et au déploiement des terminaux. Rédiger les spécifications fonctionnelles et accompagner leur mise en production. Contribuer à l'intégration de nouveaux processeurs de paiement et de nouvelles APIs. Participer à l'amélioration des processus de réconciliation financière et du ledger. Collaborer avec les développeurs et le Product Manager sur les évolutions de la plateforme.",
+      "source": "free-work.com",
+      "score": 5.6,
+      "tjm": "non communiqué",
+      "tjm_value": 0,
+      "fit_skills": [
+        "product manager",
+        "product owner"
+      ],
+      "decision": "POSTULER",
+      "industry_match": [],
+      "company": "STHREE SAS",
+      "location": "Paris",
+      "duration": null
+    },
+    {
+      "title": "Consultant MOA métier cartographie (F/H)",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/consultant-moa-amoa/consultant-moa-metier-cartographie-f-h",
+      "snippet": "Rattaché à l’équipe cartographie de la direction technique, le consultant en maîtrise d’ouvrage métier contribuera à faire évoluer les processus et les outils utilisés par les équipes de cartographes en région. Sa priorité sera d’accompagner le développement d’un outil d’ordonnancement permettant d’organiser les tâches, de respecter les délais et de suivre la qualité des travaux. À partir des spécifications fonctionnelles déjà établies, il assurera le suivi des développements réalisés par la direction des systèmes d’information, organisera les recettes métier et contribuera aux arbitrages nécessaires. Il fera le lien entre les équipes informatiques, les interlocuteurs métier nationaux et les utilisateurs régionaux, en veillant à traduire les besoins opérationnels en solutions adaptées. La mission pourra également porter sur l’analyse des besoins, l’évolution des outils de cartographie et la mise à jour de la documentation métier. Le consultant animera des ateliers de conception et de réception, assurera la traçabilité des travaux dans la base de connaissances et apportera un appui aux utilisateurs. Il prendra aussi en compte les effets des évolutions des outils sur les activités et marchés associés.",
+      "source": "free-work.com",
+      "score": 5.0,
+      "tjm": "non communiqué",
+      "tjm_value": 0,
+      "fit_skills": [
+        "consultant"
+      ],
+      "decision": "A QUALIFIER",
+      "industry_match": [],
+      "company": "ODHCOM - FREELANCEREPUBLIK",
+      "location": "Saint-Denis",
+      "duration": null
+    },
+    {
+      "title": "Seeburger Consultant (F/H)",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/consultant/seeburger-consultant-f-h",
+      "snippet": "Nous recherchons deux consultants expérimentés en intégration EDI pour soutenir les opérations EDI internationales d’un acteur du secteur automobile. Vous assurerez le support de niveaux 2 et 3 des interfaces et des communications avec les partenaires, analyserez les incidents et résoudrez les problèmes opérationnels. Vous développerez, maintiendrez, testerez et déploierez des correspondances EDI et des flux d’intégration, ainsi que configurerez et prendrez en charge les canaux et protocoles de communication. En lien avec les équipes métier, les fournisseurs, les clients et les partenaires externes, vous contribuerez également aux projets EDI, aux migrations et à l’amélioration continue. Le poste s’exerce à distance et concerne une mission située à Méru, dans l’Oise. Les ressources sont requises jusqu’à la fin de 2027 ; le premier contrat est prévu pour une durée de 120 jours, avec un démarrage visé le 4 janvier 2027.",
+      "source": "free-work.com",
+      "score": 5.0,
+      "tjm": "non communiqué",
+      "tjm_value": 0,
+      "fit_skills": [
+        "consultant"
+      ],
+      "decision": "A QUALIFIER",
+      "industry_match": [],
+      "company": "ODHCOM - FREELANCEREPUBLIK",
+      "location": "Nanterre",
+      "duration": null
+    },
+    {
+      "title": "Product Owner PEGA",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/product-owner/product-owner-pega",
+      "snippet": "Missions et responsabilités 1. Analyse et support fonctionnel Pega Analyser et assurer le suivi des incidents et anomalies applicatives. Réaliser des analyses approfondies des alertes et exceptions Pega PDC. Identifier les dysfonctionnements et leurs causes. Analyser les processus existants et proposer des axes d'amélioration. Participer aux revues et à la validation des recommandations fonctionnelles et techniques. Collaborer avec les experts Pega et les équipes de développement pour résoudre les problèmes identifiés. 2. Coordination transverse des équipes Assurer le suivi des activités entre les trois équipes : Support, Développement et Catalogue. Faciliter la communication entre les équipes fonctionnelles et techniques. Suivre les anomalies et les évolutions liées aux processus métier. Participer aux cérémonies Agile. Contribuer au suivi global des activités Pega et à leur bonne coordination. 3. Product Ownership et pilotage fonctionnel (à confirmer) Recueillir, analyser et formaliser les besoins métier. Gérer, structurer et prioriser le backlog. Rédiger les user stories et définir les critères d'acceptation. Suivre les développements et les évolutions fonctionnelles. Préparer et coordonner les tests fonctionnels et les UAT. Participer à la validation des livrables. Contribuer à l'amélioration continue des processus et de l'application. 4. Environnement technique et méthodologique Pega Platform Pega PDC (Predictive Diagnostic Cloud) Environnement DevOps Méthodologie Agile Support applicatif et analyse fonctionnelle Montreal Associates is acting as an Employment Business in relation to this vacancy.",
+      "source": "free-work.com",
+      "score": 5.0,
+      "tjm": "non communiqué",
+      "tjm_value": 0,
+      "fit_skills": [
+        "product owner"
+      ],
+      "decision": "A QUALIFIER",
+      "industry_match": [],
+      "company": "Montreal Associates",
+      "location": "France",
+      "duration": null
+    },
+    {
+      "title": "Product Owner (H/F)",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/product-owner/product-owner-h-f-1315",
+      "snippet": "Contexte de la mission ● Pilotage de produits digitaux liés aux parcours de souscription et de gestion d’offres d’assurance. ● Interaction avec des équipes techniques, métiers, sécurité, architecture et production. ● Coordination de sujets web, mobile, API, IAM/SSO, webviews, batchs et intégrations partenaires. ● Travail avec les directions métier assurance autour des problématiques de pricing, tarification et règles de gestion. ● Environnement Agile / Scrum avec forte culture delivery et enjeux de qualité de service. Responsabilités principales ● Porter la vision produit Discovery et assurer l’alignement entre les enjeux métier, techniques et utilisateurs. Connaître le parcours utilisateur ● Recueillir, challenger, cadrer et prioriser les besoins métier. ● Construire et maintenir un backlog clair, structuré et orienté valeur. ● Animer les ateliers fonctionnels et techniques avec les parties prenantes. ● Piloter le delivery agile avec les équipes de développement. ● Rédiger des user stories fonctionnelles et techniques avec critères d’acceptance. ● Assurer la coordination entre les équipes front, back, mobile, sécurité, architecture et production. ● Gérer les dépendances inter-applicatives et les impacts transverses. ● Suivre les incidents, arbitrages, plans d’action et sujets de production. ● Participer à la stratégie de release, aux validations et au suivi post-production. ● Contribuer à l’amélioration continue des processus Agile et delivery. Sujets traités dans l’équipe ● Parcours de souscription assurance web et mobile. ● SSO, IAM, gestion des tokens et authentification. ● Intégration d’Identity Provider (IDP) et sécurisation des parcours. ● Gestion des webviews mobiles et compatibilité applicative. ● Pilotage de batchs critiques et traitements volumineux. ● Intégration API avec partenaires externes. ● Suivi des performances, monitoring et coordination support. ● Gestion des offres commerciales et règles de tarification. ● Coordination des tests de performance, recettes et mises en production. ● Suivi des releases et gestion des risques opérationnels. Compétences attendues ● Très bonne maîtrise du rôle de Product Owner dans un environnement Agile. ● Expérience confirmée en gestion de backlog, priorisation et pilotage de delivery. ● Capacité à dialoguer aussi bien avec les métiers qu’avec les équipes techniques. ● Compréhension des architectures SI, APIs REST, sécurité et authentification. ● Connaissance des problématiques IAM, SSO, OAuth/OpenID Connect appréciée. ● Bonne compréhension des environnements web et mobile. ● Capacité à gérer des sujets critiques et à piloter des plans d’action transverses. ● Très bonne communication orale et écrite. ● Capacité de synthèse, structuration et sens des priorités. ● Expérience dans l’assurance, la banque ou les environnements réglementés fortement appréciée Méthodologies et outils ● Méthodologies Agile Scrum / Kanban / SAFe. ● Gestion de backlog et roadmap produit. ● Jira, Confluence, outils de ticketing et de suivi. ● Postman / Swagger pour les tests et échanges API. ● Suivi des KPIs delivery et qualité. ● Coordination de release et suivi de production.",
+      "source": "free-work.com",
+      "score": 5.0,
+      "tjm": "non communiqué",
+      "tjm_value": 0,
+      "fit_skills": [
+        "product owner"
+      ],
+      "decision": "A QUALIFIER",
+      "industry_match": [],
+      "company": "Trust IT",
+      "location": "Île-de-France",
+      "duration": null
+    }
+  ]
+}
